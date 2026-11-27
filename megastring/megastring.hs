@@ -32,6 +32,6 @@ countGroups (x:xs) = 1 + countGroups remaining
 
 main :: IO ()
 main = do
-  text <- readFile "input.txt"
+  text <- readFile "../inputs/inputstring.txt"
   let ws = lines text
   print (countGroups ws)
