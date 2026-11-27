@@ -44,7 +44,7 @@ toTuples = map toTuple
 
 main :: IO ()
 main = do
-  text <- readFile "input.txt"
+  text <- readFile "../inputs/inputdoor.txt"
   putStrLn "Congruences:"
   print $ toTuples $ lines text
   putStrLn "Solutions:"
